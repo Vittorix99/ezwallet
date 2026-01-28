@@ -1,0 +1,25 @@
+0000000000000000000000000000000000000000 a199db11a61776279b168918dc83569ae737cea0 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686153713 +0200	clone: from https://git-softeng.polito.it/se-2022-23/group-12/ezwallet.git
+a199db11a61776279b168918dc83569ae737cea0 8930add558513a101ea826f7ab354550e20adecb Vittorix99 <vittorio.digiorgio@hotmail.it> 1686153753 +0200	checkout: moving from main to TEST_VG
+8930add558513a101ea826f7ab354550e20adecb 294b922a66a2737cb6f6c75ccdec6eacf6185ad4 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686158017 +0200	commit: last update
+294b922a66a2737cb6f6c75ccdec6eacf6185ad4 e2f938a861594fe8f92fbb2b7f09ce5593d39c84 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686158040 +0200	checkout: moving from TEST_VG to TEST_FM
+e2f938a861594fe8f92fbb2b7f09ce5593d39c84 294b922a66a2737cb6f6c75ccdec6eacf6185ad4 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686158227 +0200	checkout: moving from TEST_FM to TEST_VG
+294b922a66a2737cb6f6c75ccdec6eacf6185ad4 294b922a66a2737cb6f6c75ccdec6eacf6185ad4 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686158382 +0200	checkout: moving from TEST_VG to TEST_VG
+294b922a66a2737cb6f6c75ccdec6eacf6185ad4 70fac8c6e3d82a540e61f321b3129fc36e71fcfa Vittorix99 <vittorio.digiorgio@hotmail.it> 1686176282 +0200	commit: last update
+70fac8c6e3d82a540e61f321b3129fc36e71fcfa 4298048c37c0bbd5d2471a31d2ea4d14f27bc571 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686177133 +0200	commit: last update
+4298048c37c0bbd5d2471a31d2ea4d14f27bc571 bcfca39ac297da2019af5648b52d6052f63321f3 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686179713 +0200	commit: Report completed
+bcfca39ac297da2019af5648b52d6052f63321f3 7b818ea4970ea41ac783cc0a034dfcc253efb464 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686179812 +0200	commit: Report added
+7b818ea4970ea41ac783cc0a034dfcc253efb464 59b5dab686db4418f5f07a2b282ec1e8c48682dd Vittorix99 <vittorio.digiorgio@hotmail.it> 1686179877 +0200	commit: Report added
+59b5dab686db4418f5f07a2b282ec1e8c48682dd be28e2ccdf7b0f2737ae627b1730c10f0b0bf789 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686236422 +0200	pull: Fast-forward
+be28e2ccdf7b0f2737ae627b1730c10f0b0bf789 8aa653c1384cefaa85ecff23aef6a11ed3ea85e9 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686238670 +0200	commit: small change
+8aa653c1384cefaa85ecff23aef6a11ed3ea85e9 b714f321dd5538957c515c292cdb2be3885a90db Vittorix99 <vittorio.digiorgio@hotmail.it> 1686238860 +0200	pull: Fast-forward
+b714f321dd5538957c515c292cdb2be3885a90db b714f321dd5538957c515c292cdb2be3885a90db Vittorix99 <vittorio.digiorgio@hotmail.it> 1686304291 +0200	checkout: moving from TEST_VG to TEST_VG
+b714f321dd5538957c515c292cdb2be3885a90db e2f938a861594fe8f92fbb2b7f09ce5593d39c84 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686304304 +0200	checkout: moving from TEST_VG to TEST_FM
+e2f938a861594fe8f92fbb2b7f09ce5593d39c84 f194df003f1b3c8ed4fc124260446dbb763868b8 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686304311 +0200	pull: Fast-forward
+f194df003f1b3c8ed4fc124260446dbb763868b8 3546d67e9e33afcd0fc46dbf2585e2489eedf339 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686306525 +0200	commit: Test Report update
+3546d67e9e33afcd0fc46dbf2585e2489eedf339 3546d67e9e33afcd0fc46dbf2585e2489eedf339 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686306538 +0200	reset: moving to HEAD
+3546d67e9e33afcd0fc46dbf2585e2489eedf339 db999989255fec09c38dd89af4511c0f8e4b563a Vittorix99 <vittorio.digiorgio@hotmail.it> 1686306738 +0200	commit: TestReport update
+db999989255fec09c38dd89af4511c0f8e4b563a f194df003f1b3c8ed4fc124260446dbb763868b8 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686306836 +0200	checkout: moving from TEST_FM to testdelivery
+f194df003f1b3c8ed4fc124260446dbb763868b8 13312c9c87c647574ad8b0364416eb07475fa709 Vittorix99 <vittorio.digiorgio@hotmail.it> 1686306932 +0200	commit: updateTestReport
+13312c9c87c647574ad8b0364416eb07475fa709 297a83578c1ac05a226289423d4b0f74134c7062 Vittorix99 <vittorio.digiorgio@hotmail.it> 1687801128 +0200	checkout: moving from testdelivery to delivery3
+297a83578c1ac05a226289423d4b0f74134c7062 e84500daf94a29f9287fc515c029953f3ecf4068 Vittorix99 <vittorio.digiorgio@hotmail.it> 1687804475 +0200	pull: Fast-forward
+e84500daf94a29f9287fc515c029953f3ecf4068 93e38b9cead4d427b479b7baa3cde9228a4a9058 Vittorix99 <vittorio.digiorgio@hotmail.it> 1687805165 +0200	commit: Test delete transactions fix

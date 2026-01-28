@@ -1,0 +1,6 @@
+# pack-refs with: peeled fully-peeled sorted 
+e2f938a861594fe8f92fbb2b7f09ce5593d39c84 refs/remotes/origin/TEST_FM
+8930add558513a101ea826f7ab354550e20adecb refs/remotes/origin/TEST_VG
+eae5b1469d67952a824988cdc8daa759900cb32e refs/remotes/origin/deadline2
+a199db11a61776279b168918dc83569ae737cea0 refs/remotes/origin/main
+bae1efce5de948b5b4917fed0bf86f2c7967b13e refs/tags/EZWallet_D1

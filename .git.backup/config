@@ -1,0 +1,25 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	ignorecase = true
+	precomposeunicode = true
+[remote "origin"]
+	url = https://git-softeng.polito.it/se-2022-23/group-12/ezwallet.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
+[branch "TEST_VG"]
+	remote = origin
+	merge = refs/heads/TEST_VG
+[branch "TEST_FM"]
+	remote = origin
+	merge = refs/heads/TEST_FM
+[branch "testdelivery"]
+	remote = origin
+	merge = refs/heads/testdelivery
+[branch "delivery3"]
+	remote = origin
+	merge = refs/heads/delivery3
